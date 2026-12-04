@@ -3,3 +3,5 @@ openai
 crewai
 gunicorn
 webcolors<24.11
+google-auth
+google-auth-httplib2
